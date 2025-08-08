@@ -1,0 +1,32 @@
+.testimonial-section {
+  /* background-color: #e5e7eb;
+ 
+  text-align: center;
+  font-style: italic;
+  color: #333;
+  max-width: 900px; */
+
+  background-color: #e5e7eb;
+
+  text-align: center;
+  font-style: Italic;
+
+  font-size: 24px; /* make text a bit bigger */
+
+  font-family: "Roboto", sans-serif;
+  padding: 100px 120px;
+  margin-left: -7vh;
+  margin-right: -7vh;
+  color: #1f2937;
+}
+
+.testimonial-section footer {
+  display: flex;
+
+  font-weight: bold;
+  font-style: normal;
+  color: #1f2937;
+  justify-content: flex-end;
+  margin-right: 30px;
+  font-size: 28px;
+}

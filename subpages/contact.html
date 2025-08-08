@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="../styles/contact.css" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <nav class="navbar">
+          <div class="logo">Transylvania Off Road</div>
+          <ul class="nav-links">
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="./About.html">About Us</a></li>
+            <li><a href="./prices.html">Prices</a></li>
+            <li><a href="./contact.html">Contact</a></li>
+          </ul>
+        </nav>
+      </header>
+      <section class="contact-section">
+        <h1>Contact Us</h1>
+
+        <p>
+          We put passion in every trip and are glad to offer you one life
+          holiday experience with "Transylvania Off Road". If you want to try
+          it, just contact us!
+        </p>
+        <p>Our team and the off road vehicles are waiting for you.</p>
+        <p>
+          <strong>Transylvania Off Road</strong>, Address:DN17D, 427080 Feldru
+          Romania
+        </p>
+        <p><strong>Mobile / Whatsapp:</strong>+40769390234/+4407448787254</p>
+
+        <form class="contact-form" action="#" method="post">
+          <label for="name">Name*</label>
+          <input type="text" id="name" name="name" required />
+
+          <label for="email">Email*</label>
+          <input type="email" id="email" name="email" required />
+
+          <label for="telephone">Telephone / WhatsApp*</label>
+          <input type="tel" id="telephone" name="telephone" required />
+
+          <label for="persons">Number of Persons*</label>
+          <input type="number" id="persons" name="persons" min="1" required />
+
+          <label for="departure">Departure Date*</label>
+          <input type="date" id="departure" name="departure" required />
+
+          <label for="days">Number of Days for the Tour*</label>
+          <input type="number" id="days" name="days" min="1" required />
+
+          <label for="message">Your Message*</label>
+          <textarea
+            id="message"
+            name="message"
+            rows="5"
+            placeholder="Detail the group profile and your expectations from this tour"
+            required
+          ></textarea>
+
+          <button type="submit">Submit</button>
+        </form>
+      </section>
+      <footer class="site-footer">
+        &copy; Copyright Transylvania Off Road. All rights reserved.
+      </footer>
+    </main>
+  </body>
+</html>
